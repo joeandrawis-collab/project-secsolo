@@ -8,7 +8,7 @@
 ---
 
 ## Submission Guidelines
-- **Deadline:** Friday, May 5 at 11:59 PM.  
+- **Deadline:** Friday, May 8 at 11:59 PM.  
 - **Submission Platform:** GitHub Classroom.  
 - Your project code must be submitted along with **Docker files** so the program can be run as a **Docker container**.  
 
@@ -326,10 +326,104 @@ Note that the required functionality has been split into **four subprojects**, e
 
 ---
 
-## ✅ Scoring
-- Each criterion scored **1–3 points**.  
-- **Total possible score: 24 points**.  
-- Suggested grading bands:  
-  - 20–24 → Excellent (A)  
-  - 14–19 → Satisfactory (B/C)  
-  - ≤13 → Needs Improvement (D/F)  
+# NEW 🆕 Clarifying Instructions and Grading Details
+
+## Demonstration Guidelines
+
+- **Bring your laptop(s)** for the demo.  
+- **Prepare three environments (repositories) locally on your computer**:  
+  - One Python environment  
+  - One Java environment  
+  - One combined Python + Java environment
+ 
+> Note that your TA may provide you with environments during the demo and ask you to test on them.
+
+- **Required files**:  
+  - Python: `requirements.txt`, other relevant dependency files.
+  - Java: `pom.xml`, other relevant dependency files. _No lock files for Java._
+  - The CLI parser should still identify dependencies even if these files are missing (e.g., by parsing imports directly).
+
+---
+
+### Deliverables to Generate During Demo
+Teams will be asked to run their **CLI** commands to produce:
+
+1. **SBOM** in CycloneDX format (`.json` and `.xml`)  
+2. **Dependency graph** (`.pdf` or `.html`)  
+3. **CVE vulnerabilities report** (`.pdf`)  
+
+---
+
+### Presentation Expectations
+- Walk through all three deliverables, explaining your tool’s functionality.  
+- Highlight any work that goes **beyond the base requirements** (this will be considered positively in grading).  
+- Be prepared to explain portions of your code on GitHub — ensure the most recent version is uploaded before the presentation.  
+- Clearly outline each team member’s **tasks, roles, and contributions**.  
+
+---
+
+### Time & Style
+- Total demo time: **20 minutes**.  
+- Keep answers **concise and precise**.  
+- Prepare thoroughly in advance for an efficient and professional presentation.  
+
+
+## Evaluation Criteria
+
+> Every team member will receive a grade out of 20%. 5% of it will be a team grade, 15% will be individual.
+> Ideally, each member will be responsible/accountable for one task. If not, no probem. Discuss with your TA/client and they will (_subjectively as we have to give them some executive freedom in this case_) adjust the grading to better reflect the work distribution. 
+
+| Criterion | Level 3 (Excellent) – Full Grade | Level 2 (Satisfactory) – Partial Grade | Level 1 (Needs Improvement) – Loss of Entire Grade | Mapped Sub-Project | Weight |
+|-----------|----------------------------------|----------------------------------------|---------------------------------------------------|--------------------|--------|
+| **Shared Task (5%)** | | | | | |
+| Demonstration & Presentation | Clear, well-structured demo or presentation; CLI commands intuitive; dependency graph and SBOMs shown | Demo shows basic functionality but lacks polish; CLI usable but limited | Demo confusing/incomplete; CLI missing or unclear | CLI Tool, Visualization & Reporting | *Report/presentation showing results must be submitted and reviewed during presentation* |
+| Answering TA Questions | Team confidently explains parsers, SBOM formats, CVE integration; precise and insightful | Team answers most questions but with limited detail or uncertainty | Team struggles to answer; little understanding of code or concepts | CLI Tool, Visualization & Reporting | *Questions relate to each member’s task; clarity of results and UI/UX is shared across team* |
+| Technical Detail & Functionality | Code well-structured, documented, all features implemented | Code runs with minor bugs; most features implemented | Code fails to run; major features absent | Ecosystem Parsers & SBOM Generation | |
+
+---
+
+### Team Member 1 Task: Ecosystem Parsers & Dependency Extraction (15%)
+
+- **Excellent**: Python and Java parsers implemented; parsing accurate; normalized dependency data.  
+- **Satisfactory**: Parsers partially implemented (e.g., only one language handled, or both miss certain file types).  
+- **Needs Improvement**: Parsers missing or unreliable; dependencies not extracted correctly or incompletely.  
+
+**Grade Distribution (7.5% each language):**
+- Parsing JSON/Lock Files/Requirements.txt (Python) or POM.xml (Java) – 5%  
+- Parsing imports if lock files unavailable – 2%  
+- Accurate versions for all dependencies – 0.5%  
+
+---
+
+### Team Member 2 Task: Dependency Graph & Visualization (15%)
+
+- **Excellent**: Graph shows transitive dependencies clearly; visualization intuitive and accurate.  
+- **Satisfactory**: Graph generated but unclear visualization or incorrect construction from API calls.  
+- **Needs Improvement**: Graph missing or incorrect; dependencies not visualized.  
+
+**Grade Distribution:**
+- Correct API calls and adjacency list creation – 7.5%  
+- Correct graph construction and visualization – 7.5%  
+
+---
+
+### Team Member 3 Task: Vulnerability Scanning (15%)
+
+- **Excellent**: Integrates NVD/OSV; vulnerabilities matched accurately; severity ordering correct.  
+- **Satisfactory**: Vulnerability scanning works but simplistic; limited severity sorting.  
+- **Needs Improvement**: Vulnerability scanning missing or inaccurate.  
+
+---
+
+### Team Member 4 Task: SBOM Generation & Schema Validation (15%)
+
+- **Excellent**: Generates valid CycloneDX SBOMs; schema validation passes.  
+- **Satisfactory**: SBOMs generated but with minor validation errors or incomplete metadata.  
+- **Needs Improvement**: SBOM generation missing or invalid.  
+
+**Grade Distribution:**
+- Vulnerability representation – 2.5%  
+- Download reference link for each dependency – 2.5%  
+- Capturing direct and transitive dependencies – 5%  
+- Metadata inclusion – 5%  
+
