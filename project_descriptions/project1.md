@@ -8,7 +8,7 @@
 ---
 
 ## Submission Guidelines
-- **Deadline:** Friday, May 5 at 11:59 PM.  
+- **Deadline:** Friday, May 8 at 11:59 PM.  
 - **Submission Platform:** GitHub Classroom.  
 - Your project code must be submitted along with **Docker files** so the program can be run as a **Docker container**.  
 
@@ -273,3 +273,167 @@ Note that the required functionality has been split into **four subprojects**, e
 | Anomaly Detection Performance | Accurate detection; composite scores meaningful; false positives minimized              | Detection works but simplistic; thresholds hard-coded; moderate errors        | Detection unreliable/missing; anomalies not flagged                   | Detection & Algorithms             |
 | Mitigation Strategy         | Automated rate limiting + firewall rules; safeguards included; clear recommendations    | Basic mitigation (rate limiting or firewall); limited safeguards              | Mitigation missing/ineffective; no safeguards                         | Mitigation & Firewall              |
 | Alerting & Notifications    | Alerts; detailed anomaly info + mitigation actions                | Alerts functional but missing details                      | Alerts missing or non-functional                                     | Dashboard & Alerts                |
+
+
+---
+
+# 🆕 NEW: Clarifying Instructions and Grading Details
+
+> Project worth **20 % of the course grade**. Each criterion is graded on a 4-level scale (L0 / L1 / L2 / L3) and weighted by a weight **W**. Per-sub-project score = `Σ (level × W) / Σ (3 × W)`.
+
+---
+
+## 1. Day-of-Grading Plan
+
+The total demonstration (demo) time is **20 minutes**. 
+
+The core idea of this project is to design a dashboard that visualizes the evolution of network traffic captured in a `pcap` file over time. The dashboard should enable users to:
+
+- **Monitor traffic dynamics**: Display how traffic patterns change as time progresses.  
+- **Highlight anomalies**: Identify and visually emphasize unusual or suspicious traffic behavior.  
+- **Generate alerts and notifications**: Provide timely warnings when anomalous activity is detected.  
+- **Suggest mitigating actions**: Offer guidance to users on possible responses to detected anomalies.  
+
+This is a **design-focused project**, you have the freedom to decide:  
+- How traffic is best visualized (e.g., timelines, heatmaps, interactive graphs, etc.).  
+- How anomalies are highlighted (e.g., color coding, overlays, statistical summaries, etc.).  
+- What interactive functionalities to provide (e.g., filtering, drill-down views, exporting reports, etc.).  
+
+Your goal is to create an intuitive, informative, and actionable dashboard that helps users understand traffic behavior and respond effectively to anomalies.
+
+Keep your answers during the demo concise. Prepare thoroughly beforehand — technical issues with Docker or your tool will eat into your demo time and may affect grading.
+
+1. **Bring** your team's laptop(s) with the project ready to run.
+2. **Arrive with**:
+    - Pre-trained baseline **saved to disk** and loadable. *Note that this baseline may or may not be a ML model; if it is, make sure it is trained before the demo starts*.
+    - Working `docker compose up` (or equivalent one-liner) to start your dashboard.
+    - Latest version of your code pushed to GitHub _before_ the session.
+    - You will need to show your dashboard ingesting a `pcap` file, processing it during the demo, and showcasing its capabilities. Note that you can use `csv` files during project development as you see best but your tool needs to ingest a raw `pcap` file.
+    - Come ready with a test `pcap` that you did not use during development. *Your client (TA) will have a reserved `pcap` that you can ask them to share with you for you to validate your tool against.*
+3. **You will be asked to**:
+    - Boot your tool with the baseline loaded.
+    - Run your monitoring tool on the `pcap` and walk through the dashboard live. 
+    - Show: anomaly detection/scores, alerts firing with details, mitigation rules generated, a notification arriving at a TA-supplied address.
+    - Walk through your tool's deliverables: dashboard, generated firewall rules, sent notification.
+4. **You may be asked to**:
+    - Highlight any work that goes **beyond** the base requirements (extra detectors, novel features, performance optimisations) — this is considered during grading.
+    - Explain portions of your code on GitHub.
+    - Highlight each member's tasks, roles, and contributions.
+5. **It is your team's responsibility** to demonstrate that every requirement is functioning correctly. **Failure to demonstrate a feature results in deduction for that criterion**, even if the feature exists in the code.
+
+---
+
+## 2. Levels & Scoring
+
+|Level|Meaning|Points|
+|--:|---|--:|
+|**L3**|Excellent — comprehensive, accurate, professional|3 × W|
+|**L2**|Satisfactory — works but with gaps in depth, polish, or coverage|2 × W|
+|**L1**|Needs Improvement — attempted but broken or unreliable|1 × W|
+|**L0**|Not Implemented — feature entirely absent|0 × W|
+
+> **L1 vs L0:** L1 = they tried, the code path exists, but it doesn't work right. L0 = the feature simply isn't there.
+
+**Per-sub-project score** = `Σ (level × W) / Σ (3 × W)` × 100 %.
+
+**Per-student final grade**:
+
+- Each student should ideally own one sub-project (A, B, C, or D). They get their sub-project's score as their _individual_ portion. In case this is not the case - no problem, the client/TA will discuss with you to understand how the work was distributed to grade you appropriately. _In this case, the client will be allowed some freedom in subjectively distributing the grades in the way they deem fair._
+- The portion of each student's grade is based on work **shared by all 4 members equally**.
+- Final = `0.7 × individual_sub-project + 0.3 × team_T_score`.
+- Convert to course grade: `final % × 20 / 100` = points out of 20.
+
+---
+
+## 3. Team grade — applies to all 4 members equally
+
+|#|Criterion|L3|L2|L1|W|
+|---|---|---|---|---|---|
+|T.1|**Demonstration & flow**|Demo follows a clear script: raw PCAP → detection → notification → mitigation rule|Demo works but incoherent / skips steps|Disorganised, missing key steps|3|
+|T.2|**TA Q&A**|Each member understands the entire project, all their teammate's parts conceptually, and can defend their sub-project's design and edge cases|Most questions answered; some shallow|Members can't explain their own code|3|
+|T.3|**Docker reproducibility**|Container starts cleanly on a fresh laptop in < 2 min|Works after one manual step|Fails — eats into demo time|2|
+|T.4|**Code quality & repo hygiene**|Sensible commits, clear README, no committed secrets, files organised|Works but messy commits / no README|Single commit / no docs / secrets in repo|1|
+|T.5|**Architecture**|Member can explain/draw-out the functionality/architecture of their tool on paper / whiteboard, including data flow, modules, data persistence, etc.|Incoherent description |Can't explain the architecture|1|
+
+---
+
+## 4. Sub-Project A — Baseline & Monitoring
+
+|#|Criterion|L3|L2|L1|L0|W|
+|---|---|---|---|---|---|---|
+|A.1|**PCAP ingestion**|Accepts arbitrary `.pcap` at runtime via dashboard upload **or** CLI; parsing succeeds without crash on the supplied file|Accepts only one input path; minor parse warnings on edge protocols|Hardcoded path or fails to parse||2|
+| A.2 | **Feature extraction** | Several meaningful features are extracted from the traffic to guide detection| A reasonable number of features are extracted, mostly correct and relevant| Very few features are extracted, or only one overall feature is used |---|3|
+|A.3|**Baseline persistence**|Saved to disk in a versioned format with relevant metadata; reloadable across runs |Saved + reloadable but missing metadata|Reload is broken|No persistence at all|3|
+|A.5|**Detection model depth**|Insighful and correct application of statistical measures or correct training and validation of ML model |Incorrect, faulty, or unjustified application of statistical measures or ML model |Hardcoded thresholds, no actual baseline math||3|
+
+> *Footnote 1* — During evaluation, the team must be able to explain: how their model detects network anomalies (e.g., what window (time) size does your model use for the network traffic, if any? what statistics does your model compute for the windows, if any? what features in the raw data, or generated from the data, is used by the model to detect anomalies? etc.)
+
+**Maps to:** Baseline & Monitoring sub-project member.
+
+---
+
+## 5. Sub-Project B — Detection & Algorithms
+
+|#|Criterion|L3|L2|L1|W|
+|---|---|---|---|---|---|
+|B.1|**Speed/performance**|Tool runs in _near real-time_ on the test PCAP |Slower than real-time but completes within demo budget|Stalls or never produces output|3|
+|B.2|**Anomaly score**|Continuous score per window, not a boolean. Score graph rendered neatly and clearly alongside dashboard graphs|Score exists but not well-integrated into the dashboard, e.g., in a seperate log|Boolean output only |3|
+|B.3|**Detection justification** _(see footnote 2)_|Each trigger reports why it was triggered, e.g., trigger metric, observed value, threshold, timestamp|---|Generic "attack detected" with no context|3|
+|B.4|**Detection logic**|Detects all traffic anomalies; distinguishes one continuous attack from multiple separate attacks|Cannot distinguish seperate attacks|Misses obvious anomalies|3|
+|B.5|**De-duplication**|Multiple triggers attributed to the same anomaly are collapsed to a single alert |---|Multiple alerts generated for a single anomaly (this can overwhelm the user)|1|
+
+> **Footnote 2** — You may decide to also print detections to the terminal as a fallback in case the dashboard fails to display them during demo.
+
+**Maps to:** Detection & Algorithms sub-project member.
+
+---
+
+## 6. Sub-Project C — Mitigation & Firewall
+
+|#|Criterion|L3|L2|L1|W|
+|---|---|---|---|---|---|
+|C.1|**Rate limiting**|Generate meaningful/clear logic for rate limiting|Some rate limiter present but algorithm unclear or untestable|Missing (L0)|3|
+|C.2|**Firewall rules**|Generates targeted `iptables` (or equivalent) rules with concrete IPs / ports during attack; rules visible in the dashboard mitigation panel|Generic rules that do not map to the detected attacks|Missing|3|
+|C.3|**Whitelist (trusted IPs)**|Whitelisted IPs are never rate-limited or blocked even when their traffic crosses thresholds; whitelist editable from the dashboard|Whitelist exists in config but no UI to edit|Missing|2|
+|C.4|**Blacklist (banned IPs)**|Blacklist editable from the dashboard; packet drops for blacklist visible in IP table|Blacklist exists in config only|Missing|1|
+|C.5|**Gradual / safeguarded mitigation**|Progressive, clear, and effective logic, e.g., Lenient first (rate-limit) → progressive (block specific port) → severe (block IP); confidence-gated|Single-action response (always block)|No safeguards (one-shot block on first signal — risk of self-DoS)|2|
+
+**Maps to:** Mitigation & Firewall sub-project member.
+
+---
+
+## 7. Sub-Project D — Dashboard & Alerts
+
+### 7.1 Dashboard
+
+| #    | Criterion                               | L3                                                                                                                                                                                                         | L2                                                                                             | L1                                                            | L0                                                     | W   |
+| ---- | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------ | --- |
+| D.1  | **Graphs**               | Multiple (>=4) graphs effectively showing disinct network statistics, e.g., packets/bytes vs time, unique source IPs over time, network graph connecting devices with links weighed by traffic volume. Synchronised with real timestamps (HH:MM:SS). Interactive, e.g., allows filtering, zoom, etc. | --- | Few graphs, graphs uninformative, or static images                                  |                                                        | 3   |
+| D.2  | **Time slider**                         | Both ends independently draggable; min = first packet timestamp, max = last; charts update on drag                                                                                                         | --- | No range control                                              |                                                        | 3   |
+| D.3  | **Anomaly-score visualisation**         | Score graph during detection mode with threshold line and highlighted alert windows                                                                                                                        | ---| Absent                                        |                                                        | 3   |
+| D.4  | **Whitelist / Blacklist UI**            | TA can add / remove IPs from both lists at runtime via the dashboard                                                                                                                                       | View-only or one of the two                                                                    | Neither                                                       |                                                        | 2   |
+| D.5  | **Anomaly drill-down**                  | Clicking an alert reveals relevant, insightful information about the alert, e.g., timestamp, anomalous metric, real value vs baseline/threshold, contributing source IPs/flow/etc.                                                                                                       | Static alert list with timestamps only                                                         | Single banner with no per-event detail                        |                                                        | 2   |
+| D.6  | **Interactivity & polish**              | Smooth: no layout shifts, charts redraw cleanly, no console errors                                                                                                                                         | Works but jitters / has layout bugs                                                            | Crashes / blank states / console exceptions                   |                                                        | 1   |
+
+### 7.2 Notifications
+
+| #    | Criterion                       | L3                                                                                                                                                                 | L2                                                                        | L1                                | W   |
+| ---- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------- | --------------------------------- | --- |
+| D.7  | **Live channel delivery**       | At least one of {email, Slack, WhatsApp, SMS} delivers a message **live during the eval** to a TA-supplied address                                                 | Channel configured and code path runs but no delivery to the TA's address | Channel missing or non-functional | 3   |
+| D.8  | **Notification content**        | Includes insightful alert information | --- | Generic "attack detected"         | 3   |
+| D.9 | **Cool-down / fatigue control** | First alert sent immediately; subsequent identical alerts suppressed for a configurable cool-down (~1–2 min); a final summary on attack end                        | Cool-down exists but fixed at 0 (every event sent) or absurdly long       | No cool-down — fires every window | 2   |
+
+**Maps to:** Dashboard & Alerts sub-project member.
+
+---
+
+## 8. Sub-Project Weight Summary
+
+| Sub-project                 | Σ W | Max points |
+| --------------------------- | --: | ---------: |
+| Shared (T)           |  10 |         30 |
+| Baseline & Monitoring (A)   |  11 |        33 |
+| Detection & Algorithms (B)  |  13 |         39 |
+| Mitigation & Firewall (C)   |  11 |         33 |
+| Dashboard (D) |  14 |         42 |
+| Notifications (D)  |   8 |         24 |
