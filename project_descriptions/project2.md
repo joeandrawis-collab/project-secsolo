@@ -371,14 +371,15 @@ Teams will be asked to run their **CLI** commands to produce:
 ## Evaluation Criteria
 
 > Every team member will receive a grade out of 20%. 5% of it will be a team grade, 15% will be individual.
-> Ideally, each member will be responsible/accountable for one task. If not, no probem. Discuss with your TA/client and they will (_subjectively as we have to give them some executive freedom in this case_) adjust the grading to better reflect the work distribution. 
+> Ideally, each member will be responsible/accountable for one task. If not, no probem. Discuss with your TA/client and they will (_subjectively as we have to give them some executive freedom in this case_) adjust the grading to better reflect the work distribution.
+> Read the following and align the requirement with the high-level rubric above.
 
 | Criterion | Level 3 (Excellent) – Full Grade | Level 2 (Satisfactory) – Partial Grade | Level 1 (Needs Improvement) – Loss of Entire Grade | Mapped Sub-Project | Weight |
 |-----------|----------------------------------|----------------------------------------|---------------------------------------------------|--------------------|--------|
 | **Shared Task (5%)** | | | | | |
-| Demonstration & Presentation | Clear, well-structured demo or presentation; CLI commands intuitive; dependency graph and SBOMs shown | Demo shows basic functionality but lacks polish; CLI usable but limited | Demo confusing/incomplete; CLI missing or unclear | CLI Tool, Visualization & Reporting | *Report/presentation showing results must be submitted and reviewed during presentation* |
-| Answering TA Questions | Team confidently explains parsers, SBOM formats, CVE integration; precise and insightful | Team answers most questions but with limited detail or uncertainty | Team struggles to answer; little understanding of code or concepts | CLI Tool, Visualization & Reporting | *Questions relate to each member’s task; clarity of results and UI/UX is shared across team* |
-| Technical Detail & Functionality | Code well-structured, documented, all features implemented | Code runs with minor bugs; most features implemented | Code fails to run; major features absent | Ecosystem Parsers & SBOM Generation | |
+| Demonstration & Presentation | Clear, well-structured demo or presentation; CLI commands intuitive; dependency graph and SBOMs shown | Demo shows basic functionality but lacks polish; CLI usable but limited | Demo confusing/incomplete; CLI missing or unclear | CLI Tool, Visualization & Reporting | 1 |
+| Answering TA Questions | Team confidently explains parsers, SBOM formats, CVE integration; precise and insightful | Team answers most questions but with limited detail or uncertainty | Team struggles to answer; little understanding of code or concepts | CLI Tool, Visualization & Reporting | 1 |
+| Technical Detail & Functionality | Code well-structured (e.g., Linting, sections, etc.), documented (README and code comments), all features implemented | Code runs with minor bugs; most features implemented; weak commenting and documentation | Code fails to run; major features absent | Ecosystem Parsers & SBOM Generation | 1|
 
 ---
 
