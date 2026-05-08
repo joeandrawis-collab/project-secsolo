@@ -1,0 +1,474 @@
+<bom xmlns="http://cyclonedx.org/schema/bom/1.7" version="1" serialNumber="urn:uuid:426efd64-4811-42f9-a2c0-56ef6a17ab8e">
+  <metadata>
+    <timestamp>2026-05-08T16:32:44.701885+00:00</timestamp>
+    <tools>
+      <tool>
+        <name>sbom-generator</name>
+        <version>1.0.0</version>
+      </tool>
+    </tools>
+  </metadata>
+  <components>
+    <component type="library">
+      <name>hooks</name>
+      <version>0.1.1</version>
+      <purl>pkg:pypi/hooks@0.1.1</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">86e7c210acbd99f8808e3eebd6b715b74d98802011b9c0841a8cff924e733d96</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/hooks/0.1.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/kevinjqiu/githooks</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>idna</name>
+      <version>3.13</version>
+      <purl>pkg:pypi/idna@3.13</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">585ea8fe5d69b9181ec1afba340451fba6ba764af97026f92a91d4eef164a242</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/idna/3.13/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/idna/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>models</name>
+      <version>0.9.7</version>
+      <purl>pkg:pypi/models@0.9.7</purl>
+      <licenses>
+        <license>
+          <name>GNU Lesser General Public License (LGPL), Version 3</name>
+        </license>
+      </licenses>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/models/0.9.7/</url>
+        </reference>
+        <reference type="website">
+          <url>http://bitbucket.org/neithere/pymodels/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>pytest</name>
+      <version>9.0.3</version>
+      <purl>pkg:pypi/pytest@9.0.3</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">b86ada508af81d19edeb213c681b1d48246c1a91d304c6c81a427674c17eb91c</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/pytest/9.0.3/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/pytest/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>pygments</name>
+      <version>2.20.0</version>
+      <purl>pkg:pypi/pygments@2.20.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">6757cd03768053ff99f3039c1a36d6c0aa0b263438fcab17520b30a303a82b5f</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/pygments/2.20.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/Pygments/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>certifi</name>
+      <version>2026.4.22</version>
+      <purl>pkg:pypi/certifi@2026.4.22</purl>
+      <licenses>
+        <license>
+          <name>MPL-2.0</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">8d455352a37b71bf76a79caa83a3d6c25afee4a385d632127b6afb3963f1c580</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/certifi/2026.4.22/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/certifi/python-certifi</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>cryptography</name>
+      <version>48.0.0</version>
+      <purl>pkg:pypi/cryptography@48.0.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">5c3932f4436d1cccb036cb0eaef46e6e2db91035166f1ad6505c3c9d5a635920</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/cryptography/48.0.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/cryptography/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>adapters</name>
+      <version>1.3.0</version>
+      <purl>pkg:pypi/adapters@1.3.0</purl>
+      <licenses>
+        <license>
+          <name>Apache</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">36f5d24fbdd99d00c00aaa1f724b9e124fb1a9fd1dbae19dc3dd5a483d02fd5c</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/adapters/1.3.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/adapter-hub/adapters</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>auth</name>
+      <version>1.3.0</version>
+      <purl>pkg:pypi/auth@1.3.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">f04a5ef3e5c42c53921903de1239107c536a316eebce6a979d6f7c2b7611667b</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/auth/1.3.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/auth/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>structures</name>
+      <version>0.9.5</version>
+      <purl>pkg:pypi/structures@0.9.5</purl>
+      <licenses>
+        <license>
+          <name>Apache 2.0</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">bba38305efac85c10d9462b9513f4980a35b8abe9752fd1ddab2f21c9ffdc0f9</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/structures/0.9.5/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/malinoff/structures</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>cookies</name>
+      <version>2.2.1</version>
+      <purl>pkg:pypi/cookies@2.2.1</purl>
+      <licenses>
+        <license>
+          <name>UNKNOWN</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">d6b698788cae4cfa4e62ef8643a9ca332b79bd96cb314294b864ae8d7eb3ee8e</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/cookies/2.2.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/sashahart/cookies</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>utils</name>
+      <version>1.0.2</version>
+      <purl>pkg:pypi/utils@1.0.2</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">f4d5157e27e9d434006b5b52a1ec951a34e53e7ecaa145d43a153ec452eb5d9e</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/utils/1.0.2/</url>
+        </reference>
+        <reference type="website">
+          <url>http://github.com/haaksmash/pyutils</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>typing_extensions</name>
+      <version>4.15.0</version>
+      <purl>pkg:pypi/typing_extensions@4.15.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">0cea48d173cc12fa28ecabc3b837ea3cf6f38c6d1136f85cbaaf598984861466</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/typing_extensions/4.15.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/typing-extensions/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>trustme</name>
+      <version>1.2.1</version>
+      <purl>pkg:pypi/trustme@1.2.1</purl>
+      <licenses>
+        <license>
+          <name>MIT OR Apache-2.0</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">6528ba2bbc7f2db41f33825c8dd13e3e3eb9d334ba0f909713c8c3139f4ae47f</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/trustme/1.2.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/trustme/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>chardet</name>
+      <version>7.4.3</version>
+      <purl>pkg:pypi/chardet@7.4.3</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">cc1d4eb92a4ec1c2df3b490836ffa46922e599d34ce0bb75cf41fd2bf6303d56</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/chardet/7.4.3/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/chardet/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>charset_normalizer</name>
+      <version>3.4.7</version>
+      <purl>pkg:pypi/charset_normalizer@3.4.7</purl>
+      <licenses>
+        <license>
+          <name>MIT</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">ae89db9e5f98a11a4bf50407d4363e7b09b31e55bc117b4f7d80aab97ba009e5</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/charset_normalizer/3.4.7/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/charset-normalizer/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>urllib3</name>
+      <version>2.7.0</version>
+      <purl>pkg:pypi/urllib3@2.7.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/urllib3/2.7.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/urllib3/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>simplejson</name>
+      <version>4.1.1</version>
+      <purl>pkg:pypi/simplejson@4.1.1</purl>
+      <licenses>
+        <license>
+          <name>MIT OR AFL-2.1</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">c08eb9f7a90f77ae470e19a07472e9a79ebc0d1c2315d86a72767665bd5ba79f</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/simplejson/4.1.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://github.com/simplejson/simplejson</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>requests</name>
+      <version>2.33.1</version>
+      <purl>pkg:pypi/requests@2.33.1</purl>
+      <licenses>
+        <license>
+          <name>Apache-2.0</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">18817f8c57c6263968bc123d237e3b8b08ac046f5456bd1e307ee8f4250d3517</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/requests/2.33.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/requests/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>status_codes</name>
+      <version>1.4.0</version>
+      <purl>pkg:pypi/status_codes@1.4.0</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">5e6f27a611508b2d96dfcf6dd871657f253c7a9b07036504505f46fcd5bb0bc1</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/status_codes/1.4.0/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/status-codes/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library">
+      <name>setuptools</name>
+      <version>82.0.1</version>
+      <purl>pkg:pypi/setuptools@82.0.1</purl>
+      <licenses>
+        <license>
+          <name>NOASSERTION</name>
+        </license>
+      </licenses>
+      <hashes>
+        <hash alg="SHA-256">7d872682c5d01cfde07da7bccc7b65469d3dca203318515ada1de5eda35efbf9</hash>
+      </hashes>
+      <externalReferences>
+        <reference type="distribution">
+          <url>https://pypi.org/project/setuptools/82.0.1/</url>
+        </reference>
+        <reference type="website">
+          <url>https://pypi.org/project/setuptools/</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:pypi/hooks@0.1.1"/>
+    <dependency ref="pkg:pypi/idna@3.13"/>
+    <dependency ref="pkg:pypi/models@0.9.7"/>
+    <dependency ref="pkg:pypi/pytest@9.0.3"/>
+    <dependency ref="pkg:pypi/pygments@2.20.0"/>
+    <dependency ref="pkg:pypi/certifi@2026.4.22"/>
+    <dependency ref="pkg:pypi/cryptography@48.0.0"/>
+    <dependency ref="pkg:pypi/adapters@1.3.0"/>
+    <dependency ref="pkg:pypi/auth@1.3.0"/>
+    <dependency ref="pkg:pypi/structures@0.9.5"/>
+    <dependency ref="pkg:pypi/cookies@2.2.1"/>
+    <dependency ref="pkg:pypi/utils@1.0.2"/>
+    <dependency ref="pkg:pypi/typing_extensions@4.15.0"/>
+    <dependency ref="pkg:pypi/trustme@1.2.1"/>
+    <dependency ref="pkg:pypi/chardet@7.4.3"/>
+    <dependency ref="pkg:pypi/charset_normalizer@3.4.7"/>
+    <dependency ref="pkg:pypi/urllib3@2.7.0"/>
+    <dependency ref="pkg:pypi/simplejson@4.1.1"/>
+    <dependency ref="pkg:pypi/requests@2.33.1"/>
+    <dependency ref="pkg:pypi/status_codes@1.4.0"/>
+    <dependency ref="pkg:pypi/setuptools@82.0.1"/>
+  </dependencies>
+</bom>
