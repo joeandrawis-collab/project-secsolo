@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:af3da6be-3211-4ff0-af51-7f92125b8bdb",
+  "serialNumber": "urn:uuid:96e6e604-d3c4-498b-b330-eb6904e8b0c6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-05-08T16:45:39.475768+00:00",
+    "timestamp": "2026-05-08T16:49:54.446465+00:00",
     "tools": [
       {
         "name": "sbom-generator",
@@ -15,136 +15,88 @@
   "components": [
     {
       "type": "library",
-      "name": "django",
-      "version": "2.0.1",
-      "purl": "pkg:pypi/django@2.0.1",
+      "name": "org.springframework:spring-core",
+      "version": "5.3.18",
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.18",
       "licenses": [
         {
           "license": {
-            "name": "BSD"
+            "name": "NOASSERTION"
           }
         }
       ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "d96b804be412a5125a594023ec524a2010a6ffa4d408e5482ab6ff3cb97ec12f"
-        }
-      ],
+      "hashes": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://pypi.org/project/django/2.0.1/"
+          "url": "https://repo1.maven.org/maven2/org/springframework/spring-core/5.3.18/"
         },
         {
           "type": "website",
-          "url": "https://www.djangoproject.com/"
+          "url": "https://search.maven.org/artifact/org.springframework/spring-core/5.3.18/jar"
         }
       ]
     },
     {
       "type": "library",
-      "name": "flask",
-      "version": "0.12.2",
-      "purl": "pkg:pypi/flask@0.12.2",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.13.0",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
       "licenses": [
         {
           "license": {
-            "name": "BSD"
+            "name": "NOASSERTION"
           }
         }
       ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "49f44461237b69ecd901cc7ce66feea0319b9158743dd27a2899962ab214dac1"
-        }
-      ],
+      "hashes": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://pypi.org/project/flask/0.12.2/"
+          "url": "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.0/"
         },
         {
           "type": "website",
-          "url": "http://github.com/pallets/flask/"
+          "url": "https://search.maven.org/artifact/com.fasterxml.jackson.core/jackson-databind/2.13.0/jar"
         }
       ]
     },
     {
       "type": "library",
-      "name": "pyyaml",
-      "version": "3.12",
-      "purl": "pkg:pypi/pyyaml@3.12",
+      "name": "org.apache.logging.log4j:log4j-core",
+      "version": "2.14.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "name": "NOASSERTION"
           }
         }
       ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "592766c6303207a20efc445587778322d7f73b161bd994f227adaa341ba212ab"
-        }
-      ],
+      "hashes": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://pypi.org/project/pyyaml/3.12/"
+          "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.14.1/"
         },
         {
           "type": "website",
-          "url": "http://pyyaml.org/wiki/PyYAML"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "pillow",
-      "version": "5.0.0",
-      "purl": "pkg:pypi/pillow@5.0.0",
-      "licenses": [
-        {
-          "license": {
-            "name": "Standard PIL License"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "12f29d6c23424f704c66b5b68c02fe0b571504459605cfe36ab8158359b0e1bb"
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://pypi.org/project/pillow/5.0.0/"
-        },
-        {
-          "type": "website",
-          "url": "https://python-pillow.org"
+          "url": "https://search.maven.org/artifact/org.apache.logging.log4j/log4j-core/2.14.1/jar"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:pypi/django@2.0.1",
+      "ref": "pkg:maven/org.springframework/spring-core@5.3.18",
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/flask@0.12.2",
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0",
       "dependsOn": []
     },
     {
-      "ref": "pkg:pypi/pyyaml@3.12",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:pypi/pillow@5.0.0",
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
       "dependsOn": []
     }
   ]

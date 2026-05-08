@@ -1,6 +1,6 @@
-<bom xmlns="http://cyclonedx.org/schema/bom/1.7" version="1" serialNumber="urn:uuid:228938a7-53a9-4754-9d67-2493c2bed74c">
+<bom xmlns="http://cyclonedx.org/schema/bom/1.7" version="1" serialNumber="urn:uuid:4cd3a589-f190-4af2-bc89-fc16cc4d268e">
   <metadata>
-    <timestamp>2026-05-08T16:45:39.477744+00:00</timestamp>
+    <timestamp>2026-05-08T16:49:54.448291+00:00</timestamp>
     <tools>
       <tool>
         <name>sbom-generator</name>
@@ -10,94 +10,63 @@
   </metadata>
   <components>
     <component type="library">
-      <name>django</name>
-      <version>2.0.1</version>
-      <purl>pkg:pypi/django@2.0.1</purl>
+      <name>org.springframework:spring-core</name>
+      <version>5.3.18</version>
+      <purl>pkg:maven/org.springframework/spring-core@5.3.18</purl>
       <licenses>
         <license>
-          <name>BSD</name>
+          <name>NOASSERTION</name>
         </license>
       </licenses>
-      <hashes>
-        <hash alg="SHA-256">d96b804be412a5125a594023ec524a2010a6ffa4d408e5482ab6ff3cb97ec12f</hash>
-      </hashes>
       <externalReferences>
         <reference type="distribution">
-          <url>https://pypi.org/project/django/2.0.1/</url>
+          <url>https://repo1.maven.org/maven2/org/springframework/spring-core/5.3.18/</url>
         </reference>
         <reference type="website">
-          <url>https://www.djangoproject.com/</url>
+          <url>https://search.maven.org/artifact/org.springframework/spring-core/5.3.18/jar</url>
         </reference>
       </externalReferences>
     </component>
     <component type="library">
-      <name>flask</name>
-      <version>0.12.2</version>
-      <purl>pkg:pypi/flask@0.12.2</purl>
+      <name>com.fasterxml.jackson.core:jackson-databind</name>
+      <version>2.13.0</version>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0</purl>
       <licenses>
         <license>
-          <name>BSD</name>
+          <name>NOASSERTION</name>
         </license>
       </licenses>
-      <hashes>
-        <hash alg="SHA-256">49f44461237b69ecd901cc7ce66feea0319b9158743dd27a2899962ab214dac1</hash>
-      </hashes>
       <externalReferences>
         <reference type="distribution">
-          <url>https://pypi.org/project/flask/0.12.2/</url>
+          <url>https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.0/</url>
         </reference>
         <reference type="website">
-          <url>http://github.com/pallets/flask/</url>
+          <url>https://search.maven.org/artifact/com.fasterxml.jackson.core/jackson-databind/2.13.0/jar</url>
         </reference>
       </externalReferences>
     </component>
     <component type="library">
-      <name>pyyaml</name>
-      <version>3.12</version>
-      <purl>pkg:pypi/pyyaml@3.12</purl>
+      <name>org.apache.logging.log4j:log4j-core</name>
+      <version>2.14.1</version>
+      <purl>pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1</purl>
       <licenses>
         <license>
-          <name>MIT</name>
+          <name>NOASSERTION</name>
         </license>
       </licenses>
-      <hashes>
-        <hash alg="SHA-256">592766c6303207a20efc445587778322d7f73b161bd994f227adaa341ba212ab</hash>
-      </hashes>
       <externalReferences>
         <reference type="distribution">
-          <url>https://pypi.org/project/pyyaml/3.12/</url>
+          <url>https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.14.1/</url>
         </reference>
         <reference type="website">
-          <url>http://pyyaml.org/wiki/PyYAML</url>
-        </reference>
-      </externalReferences>
-    </component>
-    <component type="library">
-      <name>pillow</name>
-      <version>5.0.0</version>
-      <purl>pkg:pypi/pillow@5.0.0</purl>
-      <licenses>
-        <license>
-          <name>Standard PIL License</name>
-        </license>
-      </licenses>
-      <hashes>
-        <hash alg="SHA-256">12f29d6c23424f704c66b5b68c02fe0b571504459605cfe36ab8158359b0e1bb</hash>
-      </hashes>
-      <externalReferences>
-        <reference type="distribution">
-          <url>https://pypi.org/project/pillow/5.0.0/</url>
-        </reference>
-        <reference type="website">
-          <url>https://python-pillow.org</url>
+          <url>https://search.maven.org/artifact/org.apache.logging.log4j/log4j-core/2.14.1/jar</url>
         </reference>
       </externalReferences>
     </component>
   </components>
   <dependencies>
-    <dependency ref="pkg:pypi/django@2.0.1"/>
-    <dependency ref="pkg:pypi/flask@0.12.2"/>
-    <dependency ref="pkg:pypi/pyyaml@3.12"/>
-    <dependency ref="pkg:pypi/pillow@5.0.0"/>
+    <dependency ref="pkg:maven/org.springframework/spring-core@5.3.18"/>
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.0"/>
+    <dependency ref="pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"/>
   </dependencies>
 </bom>
